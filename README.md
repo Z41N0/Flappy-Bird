@@ -1,17 +1,25 @@
 # Flappy Bird
 
-**Flappy Bird** is a simple recreation of the classic Flappy Bird game using C++ and SFML. The player controls a bird that automatically falls due to gravity and must flap to navigate through gaps in the obstacles.  
+<p align="center">
+  <img src="assets/images/menu.png" alt="Flappy Bird menu" width="620">
+</p>
 
-The game focuses on precise timing, smooth controls, and a minimalistic design for learning and practice.
+A C++ and SFML recreation of Flappy Bird, built as a focused game-development project.
 
-## Tech
+The project is about the essentials: responsive movement, obstacle timing, score feedback, and a compact arcade loop.
+
+## Built with
 
 - C++
 - SFML
 - Visual Studio
 
-## How to Run
+## Run it
 
 1. Open the solution file in Visual Studio.
-2. Make sure SFML is properly linked.
-3. Build and run the project.
+2. Configure SFML for the project.
+3. Build and run.
+
+## Notes
+
+This is a learning project and a recreation of an existing game concept. The source code is available under the [MIT License](LICENSE). Assets and third-party material remain subject to their original terms.
